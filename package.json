@@ -20,7 +20,7 @@
     "motion-master-client": "^0.0.424",
     "rxjs": "^7.8.1",
     "uuid": "^10.0.0",
-    "ws": "^8.17.1"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@types/cors": "^2.8.17",
